@@ -1,0 +1,65 @@
+{
+  "name": "dsh-qq-reaction-menu",
+  "version": "0.1.0",
+  "description": "QQ emoji-reaction menus for DeepSeek Harness: post a menu, bind reactions, and read group members' choices over OneBot.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib/config.mjs",
+    "lib/errors.mjs",
+    "lib/host.mjs",
+    "lib/listener.mjs",
+    "lib/onebot.mjs",
+    "lib/reaction-menu.js",
+    "lib/store.mjs",
+    "locale/en.json",
+    "locale/zh.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PROVENANCE.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-concurrency=1 --test-timeout=30000 test/*.test.mjs",
+    "check": "node --check index.js && node --check lib/config.mjs && node --check lib/errors.mjs && node --check lib/host.mjs && node --check lib/listener.mjs && node --check lib/onebot.mjs && node --check lib/reaction-menu.js && node --check lib/store.mjs",
+    "upstream:test": "node --test --test-concurrency=1 --test-timeout=20000 test/upstream-menu.test.mjs"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0"
+  },
+  "peerDependencies": {
+    "cordis": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "cordis": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "qq",
+    "onebot",
+    "reaction",
+    "emoji",
+    "menu"
+  ],
+  "license": "MIT",
+  "private": true,
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QQ Reaction Menu",
+    "description": "Emoji-reaction menus for QQ groups: post a menu with 2-5 options, pre-attach each reaction, and read members' choices from OneBot group_msg_emoji_like notices. Groups only; tools, WebSocket and sending are all off by default."
+  }
+}

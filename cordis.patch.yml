@@ -1,0 +1,8 @@
+# Bundle entry template. The package manager installs and selects this bundle;
+# do not paste package-local paths into a profile's global patch file.
+# Empty config keeps model tools and the event listener disabled (default-deny).
+# To enable: config.expose=true, config.allowGroups=["<group id>"], config.ws.enabled=true.
+- insert:
+    - id: dsh-qq-reaction-menu
+      name: 'dsh-qq-reaction-menu'
+      config: {}

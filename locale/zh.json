@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QQ 表情菜单",
+    "description": "QQ 群表情回应菜单：机器人发出带 2–5 个选项的菜单并预设表情，群友点表情即完成选择，通过 OneBot 的 group_msg_emoji_like 通知读取结果。只支持群聊，默认不开放工具、不连 WebSocket、不发消息。"
+  }
+}

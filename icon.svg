@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="QQ reaction menu">
+  <rect x="4" y="8" width="56" height="40" rx="10" fill="#1f6feb"/>
+  <path d="M20 48l-4 10 14-10z" fill="#1f6feb"/>
+  <circle cx="20" cy="28" r="5" fill="#ffd33d"/>
+  <circle cx="32" cy="28" r="5" fill="#ffd33d"/>
+  <circle cx="44" cy="28" r="5" fill="#ffd33d"/>
+</svg>
